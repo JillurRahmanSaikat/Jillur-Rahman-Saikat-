@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Md Jillur Rahman Saikat — Marketing & Merchandising</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-grid">
+    <div class="intro">
+      <h1>Md Jillur Rahman <span class="accent">Saikat</span></h1>
+      <p class="role">AGM (Marketing & Merchandising)</p>
+      <p class="contact">Uttara, Dhaka · (+88) 01979199585 · 
+        <a href="mailto:jillurrahmansaikat@gmail.com">jillurrahmansaikat@gmail.com</a>
+      </p>
+      <p>
+        <a class="btn" href="#contact">Hire Me</a>
+        <a class="btn ghost" href="#experience">Experience</a>
+      </p>
+    </div>
+
+    <div class="photo">
+      <img src="photo.jpg" alt="Md Jillur Rahman Saikat">
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- ABOUT -->
+  <section id="about" class="card">
+    <h2>Career Summary</h2>
+
+    <p>
+      Highly experienced and dynamic professional with 18 years of expertise in 
+      Marketing & Merchandising within the knit garments industry. Proven track 
+      record in managing international buyer relationships, end-to-end product 
+      development, costing, price negotiation, and ensuring timely delivery.
+    </p>
+
+    <ul class="highlights">
+      <li>Consistently achieved over <strong>98% on-time delivery</strong>.</li>
+      <li>Experienced with H&M, ARMANI, Reiss, New Wave, Like Charlie & more.</li>
+      <li>Expert in all kinds of knit garments.</li>
+    </ul>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="card">
+    <h2>Work Experience</h2>
+    <div class="timeline">
+
+      <article>
+        <h3>AGM (Marketing & Merchandising) — Purbani Group</h3>
+        <span class="date">Mar 2023 – 30 Jun 2025</span>
+        <ul>
+          <li>Communicated with buyers & suppliers.</li>
+          <li>Supervised TNA milestones and team leaders.</li>
+          <li>Coordinated yarn and trim bookings.</li>
+          <li>Ensured on-time delivery with Import/Shipment teams.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Sr. Manager — Purbani Group</h3>
+        <span class="date">Jan 2021 – Feb 2023</span>
+        <ul>
+          <li>Handled product development to shipment phase.</li>
+          <li>Negotiated pricing & managed order lifecycle.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Manager — Purbani Group</h3>
+        <span class="date">Sep 2017 – Dec 2020</span>
+        <ul>
+          <li>Managed costing, confirmations & team workflow.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Dy. Manager — Fakir Fashion Ltd</h3>
+        <span class="date">Jan 2017 – Oct 2017</span>
+        <ul>
+          <li>Oversaw production follow-up and booking coordination.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Asst. Manager — Fakir Apparels Ltd / MASCO Group</h3>
+        <span class="date">2013 – 2016</span>
+        <ul>
+          <li>Handled costing, projections & sampling.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Sr. Merchandiser → Asst. Merchandiser</h3>
+        <span class="date">2007 – 2012</span>
+        <ul>
+          <li>Handled costing, PO management & buyer communication.</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION + SKILLS -->
+  <section id="education-skills" class="two-col">
+
+    <div class="card">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>MBA in Apparels Merchandising & Fashion Management</strong> — Uttara University, 2016 (GPA 3.65/4)</li>
+        <li><strong>BSc</strong> — National University, 2000</li>
+        <li><strong>HSC (Science)</strong> — Cumilla Board, 1998</li>
+        <li><strong>SSC (Science)</strong> — Cumilla Board, 1996</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Key Skills</h2>
+      <ul>
+        <li>Apparel Merchandising · Marketing · Product Development</li>
+        <li>Buyer Negotiation · Order Management</li>
+        <li>Supply Chain · Shipment Follow-up · T&A Planning</li>
+        <li>Export · Compliance · Risk Assessment</li>
+      </ul>
+
+      <h3>Computer Skills</h3>
+      <p>Word · Excel · PowerPoint · Email · Internet</p>
+
+      <h3>Languages</h3>
+      <p>English — Proficient · Bengali — Native</p>
+    </div>
+
+  </section>
+
+  <!-- TRAINING -->
+  <section id="training" class="card">
+    <h2>Training & Certifications</h2>
+    <ul>
+      <li>Leadership Excellence – 10 Minute School</li>
+      <li>Personality Development – Fakir Apparels Ltd</li>
+      <li>Building & Leading High-Performance Teams – Fakir Apparels</li>
+      <li>Change Management – WARD</li>
+      <li>Merchant Mastery 2.0 – ICCD</li>
+    </ul>
+  </section>
+
+  <!-- REFERENCES -->
+  <section id="references" class="card">
+    <h2>References</h2>
+    <ul>
+      <li>Mahbub Milton — Executive Director, MASCO Group — 01713030238</li>
+      <li>Shahriar I. Halim — CEO, Akij Business Consultancy — 01711555071</li>
+      <li>Khasrul Alam Khasru — GM (QA), Karim Textiles — 01711026271</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="card">
+    <h2>Contact</h2>
+    <p><strong>Md Jillur Rahman Saikat</strong></p>
+    <p>House #60, Road #19, Sector #11,<br>Uttara, Dhaka-1230</p>
+    <p>Phone: 01979199585</p>
+    <p>Email: <a href="mailto:jillurrahmansaikat@gmail.com">jillurrahmansaikat@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/jillur-rahman" target="_blank">linkedin.com/in/jillur-rahman</a></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    © Md Jillur Rahman Saikat — All rights reserved.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+:root{
+  --bg:#ffffff;
+  --card:#fafafa;
+  --text:#222;
+  --muted:#6d6d6d;
+  --accent:#0b5fff;
+  --maxw:1000px;
+}
+
+body{
+  margin:0;
+  font-family:Inter,Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.container{
+  max-width:var(--maxw);
+  margin:auto;
+  padding:20px;
+}
+
+.site-header{
+  background:#fff;
+  border-bottom:1px solid #eee;
+  padding:25px 0;
+}
+
+.header-grid{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.intro h1{
+  margin:0;
+  font-size:32px;
+}
+.accent{color:var(--accent);}
+.role{color:var(--muted);margin-top:5px;}
+
+.photo img{
+  width:240px;
+  height:auto;
+  border-radius:6px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.btn{
+  display:inline-block;
+  background:var(--accent);
+  color:#fff;
+  padding:8px 14px;
+  border-radius:6px;
+  text-decoration:none;
+  margin-top:12px;
+}
+
+.btn.ghost{
+  background:transparent;
+  color:var(--accent);
+  border:1px solid var(--accent);
+  margin-left:8px;
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  margin-top:20px;
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.03);
+}
+
+.highlights{padding-left:20px;}
+
+.timeline article{
+  margin-bottom:18px;
+}
+.timeline .date{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.two-col{
+  display:grid;
+  grid-template-columns:1fr 320px;
+  gap:20px;
+}
+
+.site-footer{
+  text-align:center;
+  padding:20px;
+  color:var(--muted);
+  margin-top:30px;
+  border-top:1px solid #eee;
+}
+
+@media(max-width:850px){
+  .header-grid{flex-direction:column;align-items:flex-start;}
+  .two-col{grid-template-columns:1fr;}
+  .photo img{width:180px;}
+}
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", e => {
+      e.preventDefault();
+      const target = document.querySelector(link.getAttribute("href"));
+      if(target){
+        target.scrollIntoView({behavior:"smooth"});
+      }
+    });
+  });
+});
+photo.jpg
+index.html
+style.css
+script.js
+photo.jpg
